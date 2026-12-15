@@ -1,25 +1,22 @@
-# dsa-practice-suite
+# DSA practice suite
 
-Comprehensive Data Structures & Algorithms practice suite in C++, Python, and JavaScript.
+Algorithm exercises in plain JavaScript, one file per problem, written while practising data structures and algorithms.
 
-## Repository status
+## What is in here
 
-This repository is part of Ziad Taha's public portfolio. It may represent a product study, an academic deliverable, or a practical engineering exercise. The current source, commit history, and dependency manifests are the source of truth for implementation status.
+- Sorting: `bubble_unoptimized.js`, `optimized_bubble.js`, `insertion_sort.js`, `selection_sort.js`, `mergeSort.js`, `pivot.js`.
+- Searching: `binary_search.js`, `string_search.js`.
+- Array and string problems: `anagram.js`, `mergeArrays.js`, `max_sum_naive.js`, `max_sum_refactored.js`, `add_up_to_slower.js`, `same_refactored_solution.js`.
 
-| Detail | Value |
-|---|---|
-| Primary language | JavaScript |
-| Repository | https://github.com/ZiadtahaM/dsa-practice-suite |
-| Documentation status | Initial project map added during portfolio quality pass |
+## What it does
 
-## Local development
+Each file is a standalone function with its own example calls. Several problems appear twice, once naive and once refactored (`max_sum_naive.js` beside `max_sum_refactored.js`, for example), so the two approaches can be compared side by side.
 
-Inspect the root directory for the project manifest and follow its declared scripts before attempting a build or deployment. Where no manifest is included, preview the source with the smallest appropriate local tool and avoid inferring an unsupported server, database, authentication, payment, or AI integration.
+## What it is not
 
-## Engineering and security notes
+- No package, no test runner and no build: the files run with `node <file>`.
+- This is practice work, not a library anyone should depend on.
 
-Never commit credentials, user data, runtime configuration, or production tokens. Treat external input as untrusted, validate it at the applicable boundary, and add automated build/test checks before using the repository as a deployment source. For feature work, document the user journey, loading/error/empty states, and a rollback path.
+## Running it
 
-## Portfolio context
-
-This project sits within a wider portfolio of React/TypeScript interfaces, Node.js/NestJS services, Arabic/English product experiments, and 3D web work. See the [profile repository](https://github.com/ZiadtahaM) for a curated entry point.
+`node mergeSort.js`, or any other file.
